@@ -1,0 +1,11 @@
+{
+  "name": "ai-study-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix ai-backend\" \"npm run dev --prefix ai-frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
